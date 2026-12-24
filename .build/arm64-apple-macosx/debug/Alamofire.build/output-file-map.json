@@ -1,0 +1,313 @@
+{
+  "": {
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/primary.swiftdeps"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Alamofire.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Alamofire.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Alamofire.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Alamofire~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Alamofire.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Alamofire.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/AFError.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AFError.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AFError.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AFError~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AFError.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AFError.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/DataRequest.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataRequest.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataRequest.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataRequest~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataRequest.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataRequest.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/DataStreamRequest.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataStreamRequest.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataStreamRequest.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataStreamRequest~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataStreamRequest.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DataStreamRequest.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/DownloadRequest.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DownloadRequest.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DownloadRequest.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DownloadRequest~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DownloadRequest.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DownloadRequest.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/HTTPHeaders.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPHeaders.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPHeaders.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPHeaders~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPHeaders.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPHeaders.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/HTTPMethod.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPMethod.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPMethod.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPMethod~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPMethod.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/HTTPMethod.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/Notifications.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Notifications.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Notifications.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Notifications~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Notifications.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Notifications.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/ParameterEncoder.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoder.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoder.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoder~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoder.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoder.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/ParameterEncoding.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoding.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoding.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoding~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoding.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ParameterEncoding.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/Protected.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Protected.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Protected.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Protected~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Protected.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Protected.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/Request.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Request.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Request.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Request~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Request.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Request.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/RequestTaskMap.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestTaskMap.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestTaskMap.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestTaskMap~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestTaskMap.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestTaskMap.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/Response.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Response.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Response.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Response~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Response.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Response.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/Session.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Session.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Session.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Session~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Session.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Session.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/SessionDelegate.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/SessionDelegate.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/SessionDelegate.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/SessionDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/SessionDelegate.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/SessionDelegate.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/URLConvertible+URLRequestConvertible.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLConvertible+URLRequestConvertible.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLConvertible+URLRequestConvertible.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLConvertible+URLRequestConvertible~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLConvertible+URLRequestConvertible.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLConvertible+URLRequestConvertible.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/UploadRequest.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/UploadRequest.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/UploadRequest.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/UploadRequest~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/UploadRequest.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/UploadRequest.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Core/WebSocketRequest.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/WebSocketRequest.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/WebSocketRequest.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/WebSocketRequest~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/WebSocketRequest.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/WebSocketRequest.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Extensions/DispatchQueue+Alamofire.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DispatchQueue+Alamofire.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DispatchQueue+Alamofire.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DispatchQueue+Alamofire~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DispatchQueue+Alamofire.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DispatchQueue+Alamofire.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Extensions/OperationQueue+Alamofire.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OperationQueue+Alamofire.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OperationQueue+Alamofire.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OperationQueue+Alamofire~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OperationQueue+Alamofire.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OperationQueue+Alamofire.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Extensions/Result+Alamofire.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Result+Alamofire.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Result+Alamofire.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Result+Alamofire~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Result+Alamofire.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Result+Alamofire.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Extensions/StringEncoding+Alamofire.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/StringEncoding+Alamofire.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/StringEncoding+Alamofire.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/StringEncoding+Alamofire~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/StringEncoding+Alamofire.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/StringEncoding+Alamofire.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Extensions/URLRequest+Alamofire.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLRequest+Alamofire.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLRequest+Alamofire.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLRequest+Alamofire~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLRequest+Alamofire.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLRequest+Alamofire.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Extensions/URLSessionConfiguration+Alamofire.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLSessionConfiguration+Alamofire.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLSessionConfiguration+Alamofire.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLSessionConfiguration+Alamofire~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLSessionConfiguration+Alamofire.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLSessionConfiguration+Alamofire.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/AlamofireExtended.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AlamofireExtended.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AlamofireExtended.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AlamofireExtended~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AlamofireExtended.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AlamofireExtended.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/AuthenticationInterceptor.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AuthenticationInterceptor.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AuthenticationInterceptor.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AuthenticationInterceptor~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AuthenticationInterceptor.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/AuthenticationInterceptor.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/CachedResponseHandler.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/CachedResponseHandler.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/CachedResponseHandler.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/CachedResponseHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/CachedResponseHandler.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/CachedResponseHandler.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/Combine.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Combine.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Combine.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Combine~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Combine.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Combine.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/Concurrency.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Concurrency.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Concurrency.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Concurrency~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Concurrency.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Concurrency.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/EventMonitor.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/EventMonitor.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/EventMonitor.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/EventMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/EventMonitor.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/EventMonitor.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/MultipartFormData.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartFormData.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartFormData.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartFormData~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartFormData.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartFormData.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/MultipartUpload.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartUpload.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartUpload.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartUpload~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartUpload.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/MultipartUpload.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/NetworkReachabilityManager.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/NetworkReachabilityManager.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/NetworkReachabilityManager.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/NetworkReachabilityManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/NetworkReachabilityManager.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/NetworkReachabilityManager.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/OfflineRetrier.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OfflineRetrier.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OfflineRetrier.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OfflineRetrier~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OfflineRetrier.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/OfflineRetrier.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/RedirectHandler.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RedirectHandler.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RedirectHandler.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RedirectHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RedirectHandler.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RedirectHandler.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/RequestCompression.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestCompression.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestCompression.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestCompression~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestCompression.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestCompression.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/RequestInterceptor.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestInterceptor.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestInterceptor.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestInterceptor~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestInterceptor.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RequestInterceptor.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/ResponseSerialization.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ResponseSerialization.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ResponseSerialization.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ResponseSerialization~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ResponseSerialization.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ResponseSerialization.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/RetryPolicy.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RetryPolicy.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RetryPolicy.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RetryPolicy~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RetryPolicy.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/RetryPolicy.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/ServerTrustEvaluation.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ServerTrustEvaluation.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ServerTrustEvaluation.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ServerTrustEvaluation~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ServerTrustEvaluation.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/ServerTrustEvaluation.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/URLEncodedFormEncoder.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLEncodedFormEncoder.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLEncodedFormEncoder.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLEncodedFormEncoder~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLEncodedFormEncoder.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/URLEncodedFormEncoder.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/Sources/Alamofire/Features/Validation.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Validation.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Validation.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Validation~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Validation.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/Validation.dia"
+  },
+  "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/resource_bundle_accessor.d",
+    "object": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/beeoneinnovations/Desktop/AlamofireCustom/.build/arm64-apple-macosx/debug/Alamofire.build/resource_bundle_accessor.dia"
+  }
+}
